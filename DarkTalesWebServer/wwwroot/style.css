@@ -517,17 +517,17 @@ h1, h2, h3, h4,
     .image-frame { height: 300px; }
 }
 /* =========================================
-   Стили для МОДАЛЬНОГО ОКНА (Попап)
+   Г‘ГІГЁГ«ГЁ Г¤Г«Гї ГЊГЋГ„ГЂГ‹ГњГЌГЋГѓГЋ ГЋГЉГЌГЂ (ГЏГ®ГЇГ ГЇ)
    ========================================= */
 .modal {
-    display: none; /* Скрыто по умолчанию */
+    display: none; /* Г‘ГЄГ°Г»ГІГ® ГЇГ® ГіГ¬Г®Г«Г·Г Г­ГЁГѕ */
     position: fixed;
     z-index: 2000;
     left: 0;
     top: 0;
     width: 100%;
     height: 100%;
-    background-color: rgba(0, 0, 0, 0.85); /* Темный полупрозрачный фон */
+    background-color: rgba(0, 0, 0, 0.85); /* Г’ГҐГ¬Г­Г»Г© ГЇГ®Г«ГіГЇГ°Г®Г§Г°Г Г·Г­Г»Г© ГґГ®Г­ */
     justify-content: center;
     align-items: center;
     backdrop-filter: blur(5px);
@@ -576,7 +576,7 @@ h1, h2, h3, h4,
     display: flex;
     gap: 30px;
     align-items: flex-start;
-    flex-wrap: wrap; /* Для мобильных */
+    flex-wrap: wrap; /* Г„Г«Гї Г¬Г®ГЎГЁГ«ГјГ­Г»Гµ */
 }
 
     .modal-body img {
@@ -599,7 +599,7 @@ h1, h2, h3, h4,
 
 .modal-points {
     font-size: 1.3rem;
-    color: #5cbf45; /* Зеленый цвет для очков */
+    color: #5cbf45; /* Г‡ГҐГ«ГҐГ­Г»Г© Г¶ГўГҐГІ Г¤Г«Гї Г®Г·ГЄГ®Гў */
     font-weight: bold;
     margin-bottom: 20px;
     font-family: var(--font-heading);
@@ -610,6 +610,6 @@ h1, h2, h3, h4,
     font-size: 1.1rem;
     line-height: 1.6;
     max-height: 300px;
-    overflow-y: auto; /* Если описание длинное, будет скролл */
+    overflow-y: auto; /* Г…Г±Г«ГЁ Г®ГЇГЁГ±Г Г­ГЁГҐ Г¤Г«ГЁГ­Г­Г®ГҐ, ГЎГіГ¤ГҐГІ Г±ГЄГ°Г®Г«Г« */
     padding-right: 10px;
 }
